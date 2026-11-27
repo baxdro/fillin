@@ -1,9 +1,0 @@
-{
-  "name": "filin",
-  "version": "0.1.0",
-  "private": true,
-  "description": "Evidence-first security audit skill for coding agents",
-  "license": "MIT",
-  "engines": { "node": ">=20" },
-  "scripts": { "test": "node --test" }
-}
